@@ -1,67 +1,101 @@
-# UI/UX Designer Portfolio — GitHub Pages
+# 👋 PORTOFOLIO — ZAHRA NUR ROHMAH
 
-Template website portofolio personal untuk mahasiswa yang ingin melamar magang di bidang UI/UX Design.
+**Mahasiswa Informatika | Software Engineering | Algoritma & Struktur Data | UI/UX Design**
 
-## Isi website
-- Hero section dan status terbuka untuk magang
-- Tentang saya
-- Keahlian UI/UX dan tools
-- Project showcase
-- Pendidikan
-- Kontak dan tautan media profesional
-- Responsive untuk desktop, tablet, dan ponsel
+Selamat datang di repository portofolio saya!
 
-## 1. Personalisasi sebelum dipublikasikan
+Saya adalah mahasiswa Informatika di **Universitas Teknologi Digital Indonesia (UTDI)** yang memiliki ketertarikan pada pengembangan perangkat lunak, algoritma dan struktur data, serta desain antarmuka dan pengalaman pengguna (UI/UX).
 
-Buka `index.html`, lalu cari dan ganti bagian berikut:
+Saya senang mempelajari teknologi baru, menyelesaikan permasalahan melalui pemrograman, dan merancang aplikasi digital yang mudah digunakan.
 
-| Teks contoh | Ganti dengan |
-|---|---|
-| `Nama Kamu` | Nama lengkap |
-| `Nama Universitas` | Nama kampus |
-| `Program Studi Informatika` | Program studi |
-| `2023 — Sekarang` | Tahun kuliah yang benar |
-| `emailkamu@example.com` | Email aktif |
-| `https://www.linkedin.com/` | URL LinkedIn pribadi |
-| `https://github.com/` | URL profil GitHub pribadi |
-| Tautan `https://www.figma.com/` pada proyek | Link Figma/proyek milik sendiri |
+## 👩‍💻 About Me
 
-**Penting:** tiga proyek yang ditampilkan saat ini adalah contoh konsep visual/template, bukan klaim proyek yang sudah pernah dikerjakan. Ganti nama, deskripsi, gambar, dan tautannya dengan karya asli sebelum mengirim lamaran. Jika belum punya proyek, buat studi kasus sederhana dan jelaskan bahwa itu proyek latihan/concept project.
+- **Nama:** Zahra Nur Rohmah
+- **Program Studi:** Informatika
+- **Universitas:** Universitas Teknologi Digital Indonesia
+- **Minat:** Software Engineering, Algoritma & Struktur Data, UI/UX Design
+- **Domisili:** Bantul, DIY
+- **Email:** zahranrrh28@gmail.com
 
-## 2. Cara upload ke GitHub
+## 🛠️ Skills & Tools
 
-1. Login ke [GitHub](https://github.com/).
-2. Klik tombol **New repository**.
-3. Beri nama repository, misalnya `portfolio`.
-4. Pilih **Public**, lalu klik **Create repository**.
-5. Klik **Add file → Upload files**.
-6. Upload `index.html`, `style.css`, `script.js`, dan file `README.md` ini.
-7. Klik **Commit changes**.
+**Technical Skills**
+- Software Engineering
+- Data Structures & Algorithms
+- Object-Oriented Programming (OOP)
+- Functional Programming
+- UI/UX Design
+- Wireframing & Prototyping
 
-## 3. Aktifkan GitHub Pages
+**Programming Languages & Tools**
+- Java
+- C++
+- HTML, CSS, JavaScript
+- MySQL
+- Figma
+- Visual Studio Code
+- Git & GitHub
 
-1. Buka repository yang baru dibuat.
-2. Pilih **Settings → Pages**.
-3. Pada bagian **Build and deployment**, pilih **Deploy from a branch**.
-4. Pilih branch `main` dan folder `/ (root)`.
-5. Klik **Save**.
-6. Tunggu proses publikasi selesai. Alamat website biasanya menjadi:
+**Soft Skills**
+- Communication
+- Teamwork
+- Problem Solving
+- Time Management
 
-`https://USERNAME.github.io/portfolio/`
+## 📂 Featured Projects
 
-Ganti `USERNAME` dengan username GitHub milikmu. Jika nama repository berbeda, sesuaikan bagian URL setelah `.io/`.
+### 1. Kantinku — Food Ordering App
 
-## 4. Struktur file
+Perancangan antarmuka dan prototipe aplikasi pemesanan makanan kantin kampus untuk membantu mengurangi antrean dan mempermudah proses pemesanan.
 
-```text
-portfolio/
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-```
+- Role: UI/UX Designer
+- Tools: Figma
+- Year: 2025
 
-## Catatan
-- Website memakai HTML, CSS, dan JavaScript biasa, tanpa proses build.
-- Google Fonts memerlukan koneksi internet agar font DM Sans dan Manrope tampil sesuai desain.
-- Pastikan semua tautan kontak dan proyek sudah benar sebelum membagikan website.
+🔗 [View Kantinku Prototype](https://www.figma.com/proto/uBzSaTnKZeMeAjYRCzB3tM/KANTINKU?node-id=102-5&page-id=1%3A5&starting-point-node-id=27%3A567&t=4IHEaPuC7HuLQLuB-1)
+
+### 2. NutriLacta — Mother & Baby Nutrition App
+
+Perancangan aplikasi edukasi ibu menyusui dan MPASI dengan fitur pelacakan jadwal menyusui, pemantauan gizi, dan rekomendasi resep MPASI.
+
+- Role: UI/UX Designer
+- Tools: Figma
+
+🔗 [View NutriLacta Design](https://www.figma.com/design/Tbb4LZ5wt5w4zXYl883gqk/NutriLacta?node-id=0-1&t=oyEIjpjz0c2zPg9y-1)
+
+### 3. Programming & Data Structures Projects
+
+Kumpulan proyek praktikum pemrograman yang mencakup implementasi struktur data, algoritma pencarian dan pengurutan, serta paradigma pemrograman prosedural, OOP, dan fungsional.
+
+- Role: Software Developer
+- Tools: Java, C++, GitHub
+
+## 🤝 Organizational Experience
+
+**Anggota Karang Taruna**  
+2021 – Sekarang
+
+Berpartisipasi dalam kegiatan sosial, kemasyarakatan, dan pelaksanaan berbagai kegiatan di lingkungan dusun.
+
+## 🎯 Career Interests
+
+Saya tertarik untuk mengembangkan karier dan mendapatkan pengalaman profesional di bidang:
+
+- Software Engineer
+- Junior Software Developer
+- UI/UX Designer
+- Frontend Developer
+
+Saat ini saya terbuka terhadap kesempatan magang, kolaborasi, dan pengalaman baru untuk meningkatkan kemampuan serta memberikan kontribusi dalam tim.
+
+## 📬 Contact Me
+
+- **Email:** zahranrrh28@gmail.com
+- **WhatsApp:** +62 896-2979-4218
+- **GitHub:** [Profil GitHub](https://github.com/zahranrrh28-max)
+
+---
+
+*Thank you for visiting my portfolio!*
+
+© 2026 Zahra Nur Rohmah
